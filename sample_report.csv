@@ -1,0 +1,9 @@
+line,slug,title,status,post_id,http_status,reason,warning,link
+2,choose-standing-desk,How to Choose a Standing Desk in 2027,posted,100,,,,https://client.example/?p=100
+3,ergonomic-chair-checklist,Ergonomic Chair Buying Checklist,posted,101,,,,https://client.example/?p=101
+4,monitor-arms-explained,Monitor Arms Explained,validation_failed,,,missing meta_title,,
+5,Best Desk Lamps!,Best Desk Lamps,validation_failed,,,"invalid slug 'Best Desk Lamps!' (lowercase letters, digits, hyphens only)",,
+6,cable-management-guide,The Complete and Definitive Guide to Cable Management Under Any Desk,validation_failed,,,title is 68 chars (max 60),,
+7,keyboard-trays-worth-it,Keyboard Trays: Worth It?,validation_failed,,,meta_description is 164 chars (max 160),,
+8,home-office-trends-2025,Home Office Trends 2025,validation_failed,,,publish_date 2025-03-01T09:00:00Z is in the past,,
+9,footrest-review-roundup,Footrest Review Roundup,validation_failed,,,"category 'reviews' not in ['blog', 'guides', 'news']",,
